@@ -1025,7 +1025,7 @@ hline: -5, 下限 −5%, 橙
 | `Ctrl+Shift+S` / `Ctrl+N` / `Ctrl+F4` / `Ctrl+Shift+T` | 名前を付けて保存／新しい文書／閉じる／閉じた文書を開き直す（exe） |
 | `Ctrl+Shift+F` | 全部の文書から探す |
 | `F3` / `Shift+F3` | 次／前を探す |
-| `F8` / `Shift+F8` / `Ctrl+Shift+M` | 次／前の ⚠ ／ ⚠ の一覧 |
+| `F8` / `Shift+F8` / `Ctrl+Shift+M` | 次／前の ⚠ ／ ⚠ の一覧（差分の文書では `F8` / `Shift+F8` が次／前の直し） |
 | `Ctrl+K` の後に `Ctrl+T` / `V` / `Ctrl+I` / `Ctrl+S` | テーマ／エディタを横に並べる／カーソルの所の記法の説明／キーの一覧 |
 | `Ctrl+P` | 印刷 |
 | `Ctrl+,` | 設定パネル |
