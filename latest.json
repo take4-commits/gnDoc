@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.6q",
-    "date": "2026-12-03",
-    "notes": "文書に番号とリビジョンを持たせ、AI が直した版などの版違いを開く・貼ると差分を見るか尋ねます。AI の変更の記録と差分を突き合わせ、記録に無い直しを橙で示します（🤖 要約仕様に 6 章）",
+    "version": "v0.4.6y",
+    "date": "2026-12-05",
+    "notes": "番号の無い文書でも、ファイル名の末尾の版（_v2・_rev3・_20261204・(2) など）と最初の見出しで同じ文書の版違いを見つけ、開くときに差分を見るか尋ねます。文書の番号の行は先頭に書きます",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.6q/gnDoc.exe",
-      "size": 4603904,
-      "sha256": "f961d32b90a460ac48e7e14de9dc9bbabe9e3c337768f4f01a3326f0ca5c9c4b"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.6y/gnDoc.exe",
+      "size": 4615680,
+      "sha256": "9db337fb45f671134462dae7aa663014b2f9e46fc331ce39b28cc6a77216cfe1"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.6q",
+    "version": "v0.4.6y",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "815f81e801f59a7785b2c12766e383e5ce05ffda13b72ab766de65742d03fd56"
+    "sha256": "35a9e9a021ebe459c9256f166f3dd779695b4bfe72be24db1549d84eb72aa86d"
   }
 }
