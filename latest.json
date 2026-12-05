@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.6y",
+    "version": "v0.4.6z",
     "date": "2026-12-05",
-    "notes": "番号の無い文書でも、ファイル名の末尾の版（_v2・_rev3・_20261204・(2) など）と最初の見出しで同じ文書の版違いを見つけ、開くときに差分を見るか尋ねます。文書の番号の行は先頭に書きます",
+    "notes": "差分の文書で、相対パスの画像が「画像が見つかりません」になっていたのを直しました。差分の文書は、新しい方の文書のフォルダから画像を引きます。画像を差し替えた所は、前の画像（赤の枠で薄く）と今の画像（青の二重の枠）を並べ、直しの一覧には「🖼 ファイル名」と出します",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.6y/gnDoc.exe",
-      "size": 4615680,
-      "sha256": "9db337fb45f671134462dae7aa663014b2f9e46fc331ce39b28cc6a77216cfe1"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.6z/gnDoc.exe",
+      "size": 4616704,
+      "sha256": "18c39b7a51706d48f06485010f57da006596cc8bc5933fa28c48cdea1bc89a87"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.6y",
+    "version": "v0.4.6z",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "35a9e9a021ebe459c9256f166f3dd779695b4bfe72be24db1549d84eb72aa86d"
+    "sha256": "987bd63d90249c2e52da7bedda820377d9b9b69a1507b110c9ac4cee7534d327"
   }
 }
