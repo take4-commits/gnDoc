@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.7",
-    "date": "2026-12-05",
-    "notes": "exe で保存した文書へ画像を貼ると、文書のフォルダの `images/` に png で書き、本文には相対パスを入れます（今までは文書の中に埋め込んでいました）。置き場所は設定で選べます",
+    "version": "v0.4.7d",
+    "date": "2026-12-06",
+    "notes": "レビューのコメントで、PDF の赤丸のように ○ □ を好きな大きさで重ねられます。ビュワーの右クリックの「⭕ 丸で囲む」「▭ 四角で囲む」からドラッグし、中身なしでも付きます",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.7/gnDoc.exe",
-      "size": 4654080,
-      "sha256": "bd9be8368fb5bc40ce91c6d567878445ca286de260c534139d471fe3ed80195f"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.7d/gnDoc.exe",
+      "size": 4683264,
+      "sha256": "91ea4ab06fd0e18c02f4a0633663e8b33537127177b0cbcd628d962d979a5435"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.7",
+    "version": "v0.4.7d",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "db18d63959a3aa0db92fd0615c14d077b32198bf18c6c3f18b79b8a3e8f2b4b5"
+    "sha256": "970785c65df4959c6c3fb0a1bbf291a6637590603ccbadf6156ff68986c69a70"
   }
 }
