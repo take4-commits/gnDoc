@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.6z",
+    "version": "v0.4.7",
     "date": "2026-12-05",
-    "notes": "差分の文書で、相対パスの画像が「画像が見つかりません」になっていたのを直しました。差分の文書は、新しい方の文書のフォルダから画像を引きます。画像を差し替えた所は、前の画像（赤の枠で薄く）と今の画像（青の二重の枠）を並べ、直しの一覧には「🖼 ファイル名」と出します",
+    "notes": "exe で保存した文書へ画像を貼ると、文書のフォルダの `images/` に png で書き、本文には相対パスを入れます（今までは文書の中に埋め込んでいました）。置き場所は設定で選べます",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.6z/gnDoc.exe",
-      "size": 4616704,
-      "sha256": "18c39b7a51706d48f06485010f57da006596cc8bc5933fa28c48cdea1bc89a87"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.7/gnDoc.exe",
+      "size": 4654080,
+      "sha256": "bd9be8368fb5bc40ce91c6d567878445ca286de260c534139d471fe3ed80195f"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.6z",
+    "version": "v0.4.7",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "987bd63d90249c2e52da7bedda820377d9b9b69a1507b110c9ac4cee7534d327"
+    "sha256": "db18d63959a3aa0db92fd0615c14d077b32198bf18c6c3f18b79b8a3e8f2b4b5"
   }
 }
