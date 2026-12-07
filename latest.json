@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.7e",
+    "version": "v0.4.7f",
     "date": "2026-12-07",
-    "notes": "マス目の flow の箱の間の隙間を、開きの行の `隙間=4,40`（横は行の幅の %・縦は段の間の px）で詰められます。`箱=詰める` で箱の余白も詰まり、字の折り返しが減ります",
+    "notes": "gnDocView 版で書き出した flow の箱の色が、Mermaid の薄紫に戻っていたのを直しました。画面と同じ色で files の図に入ります",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.7e/gnDoc.exe",
-      "size": 4688896,
-      "sha256": "362e6dd8e45fae6c8e20e667280792260e390541200a72feb689f41fcb1687d5"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.7f/gnDoc.exe",
+      "size": 4689408,
+      "sha256": "5ee7e0652462f807d86b7950f37ca3075681b9d9be7937dd56793f66845bc250"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.7e",
+    "version": "v0.4.7f",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "cb0ca0b019ae5f9ffe973c9ace1e25fed72945a57a9899fd7dec5f9dd9087037"
+    "sha256": "a66002cf4bbc35c04523ae380d089b7095da54615edcace1cf9022b5d6b6521a"
   }
 }
