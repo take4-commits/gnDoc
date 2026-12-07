@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.7f",
+    "version": "v0.4.7g",
     "date": "2026-12-07",
-    "notes": "gnDocView 版で書き出した flow の箱の色が、Mermaid の薄紫に戻っていたのを直しました。画面と同じ色で files の図に入ります",
+    "notes": "マス目の flow の折れ線が、同じ位置に並んだり端と端でつながって1本に見えたりするのを、片方を少しずらして引くようにしました",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.7f/gnDoc.exe",
-      "size": 4689408,
-      "sha256": "5ee7e0652462f807d86b7950f37ca3075681b9d9be7937dd56793f66845bc250"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.7g/gnDoc.exe",
+      "size": 4693504,
+      "sha256": "c1c7267b2e1d510215d579819158824f0c07c72c9818f6ab6f25d001f42e924a"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.7f",
+    "version": "v0.4.7g",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "a66002cf4bbc35c04523ae380d089b7095da54615edcace1cf9022b5d6b6521a"
+    "sha256": "89e1be68552d16aaa35097edb82a6a3c3515279297c31521126c4cf865757cfd"
   }
 }
