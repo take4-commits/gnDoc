@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.7g",
-    "date": "2026-12-07",
-    "notes": "マス目の flow の折れ線が、同じ位置に並んだり端と端でつながって1本に見えたりするのを、片方を少しずらして引くようにしました",
+    "version": "v0.4.7i",
+    "date": "2026-12-09",
+    "notes": "書き出した HTML（単一HTML・gnDocView 版）で、画像を押すと暗い幕の上に大きく出すようにしました（Esc・幕を押す・✕ で閉じる・⤢ で全画面）",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.7g/gnDoc.exe",
-      "size": 4693504,
-      "sha256": "c1c7267b2e1d510215d579819158824f0c07c72c9818f6ab6f25d001f42e924a"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.7i/gnDoc.exe",
+      "size": 4699136,
+      "sha256": "5b194de1b11e4c5a021d278344ab87a0eca16cd6e5f9d641208c59c9073f0142"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.7g",
+    "version": "v0.4.7i",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "89e1be68552d16aaa35097edb82a6a3c3515279297c31521126c4cf865757cfd"
+    "sha256": "9a90fe6861b041647464c6e004237a966ca13f8cb6767d7ac2157428c8200132"
   }
 }
