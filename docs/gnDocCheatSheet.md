@@ -965,8 +965,9 @@ Markdown に寄せの記法は無いので HTML を直接書きます。**開始
 | `matrix{priority}` | キー行 `高/高` `高/低` `低/高` `低/低`（重要度/緊急度）の下に1行1項目 | `すぐやる` `計画する` `任せる` `減らす` でも可 |
 | `seq` | A → B: 内容 \| 非同期 | `→` 実線・`⇢` `-->` 破線・`←` 逆向き。Mermaid に直して描く |
 | `org` | インデントで階層（`名前 \| 補足`） | 上から下の組織図。Mermaid に直して描く |
+| `memmap` | 範囲 \| 名称 \| 色 \| 説明（範囲は `0x2000_0000 + 32 KB`・`開始 - 終わり`・前に続くなら `+ 4 KB`） | 空白2つ下げると中の割り当て。既定は上が高いアドレス・高さは対数・空きを詰める。`{逆順}` `{等倍}` `{同じ高さ}` `{空きなし}` |
 
-**色を自動で付ける**（v0.4.8）: 言語名の後ろに `{AutoColor}`（例 `steps{AutoColor}`・`flow{grid=3, AutoColor}`・`mermaid{AutoColor}`）。色を書いていない物に 青→緑→紫→青緑→橙→黄 の順で色を付けます。書いた色はそのまま。単位は flow の箱・timeline の点・gantt-lite と progress の区分（無ければ棒）・steps の番号・org の枝・seq の人・mermaid の flowchart の箱です。
+**色を自動で付ける**（v0.4.8）: 言語名の後ろに `{AutoColor}`（例 `steps{AutoColor}`・`flow{grid=3, AutoColor}`・`mermaid{AutoColor}`）。色を書いていない物に 青→緑→紫→青緑→橙→黄 の順で色を付けます。書いた色はそのまま。単位は flow の箱・timeline の点・gantt-lite と progress の区分（無ければ棒）・steps の番号・org の枝・seq の人・mermaid の flowchart の箱・memmap の領域（予約・未使用は灰）です。
 
 ## 図を描く
 

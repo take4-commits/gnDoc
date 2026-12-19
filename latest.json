@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.8",
+    "version": "v0.4.8a",
     "date": "2026-12-20",
-    "notes": "言語名の後ろに `{AutoColor}` と書くと、flow・timeline・gantt-lite・progress・steps・org・seq・mermaid の図で、色を書いていない物に gnDoc の色を順に付けます",
+    "notes": "メモリーマップ図 `memmap` を足しました。1行に `範囲 | 名称 | 色 | 説明` と書くと、左に帯・右に引出線でアドレス・名称・サイズを並べた図になります（空きは詰め、字下げで中の割り当て・`{逆順}`・`{等倍}`・`{AutoColor}`）",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.8/gnDoc.exe",
-      "size": 4738560,
-      "sha256": "c006fc37fd7e3f965d853220a725c526d0b2eacd9e27dc547b67d34a943e4f56"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.8a/gnDoc.exe",
+      "size": 4746752,
+      "sha256": "01364c256c131029a1679c17f1374a81ac1ae39143c033b60e15bf04e80b6ef4"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.8",
+    "version": "v0.4.8a",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "f5f8c55593a1c7a56740994c47b36e0db3ed3103a58109c1f0c296295382e0ff"
+    "sha256": "05baaa0dc42ed3295d2f3453a635c56fa7fe08988001addf7697362723b7b04d"
   }
 }
