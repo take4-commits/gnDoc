@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.7x",
-    "date": "2026-12-19",
-    "notes": "v0.4.7o〜x のまとめ: 設計書の型と要約仕様の決まり（図の選び方・SVG で図解）・Ctrl+Shift+V の貼り付けと CSV の表・定義リスト・エスケープ・表の題・本文の目次・Google で検索・🔄 でファイルから読み直す・押してほしいボタンのアピール",
+    "version": "v0.4.8",
+    "date": "2026-12-20",
+    "notes": "言語名の後ろに `{AutoColor}` と書くと、flow・timeline・gantt-lite・progress・steps・org・seq・mermaid の図で、色を書いていない物に gnDoc の色を順に付けます",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.7x/gnDoc.exe",
-      "size": 4732416,
-      "sha256": "3e20be36fe420763098a1ef75515514be42f904c6f1240f2aa22aaa3993467eb"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.8/gnDoc.exe",
+      "size": 4738560,
+      "sha256": "c006fc37fd7e3f965d853220a725c526d0b2eacd9e27dc547b67d34a943e4f56"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.7x",
+    "version": "v0.4.8",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "dc4d2bb0964ddc225ab9839afcad8eda82158fa8607c8ec9c344ccd3c5183f3e"
+    "sha256": "f5f8c55593a1c7a56740994c47b36e0db3ed3103a58109c1f0c296295382e0ff"
   }
 }
