@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.8g",
+    "version": "v0.4.8h",
     "date": "2026-12-20",
-    "notes": "ブラウザ版の簡易ブラウザのアドレスバーに ↗ を足しました。枠の中で開けないサイトを、ブラウザの新しいタブで開きます（次からは自動）",
+    "notes": "簡易ブラウザでダウンロードしている間、ステータスバーとアドレスバーに進み具合（％・量）を出し、終わったら緑の「✅ ダウンロード完了」と 📂（エクスプローラーで表示）を出すようにしました（exe 版）",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.8g/gnDoc.exe",
-      "size": 4749312,
-      "sha256": "d1dffe8f05e8f5950455644c5fe9ec807caf620fff373385f4900a9e04a6a249"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.8h/gnDoc.exe",
+      "size": 4759040,
+      "sha256": "4767c0c83269513cd0111091777456c2622b3019cc2c8cbc528eb125a36b586b"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.8g",
+    "version": "v0.4.8h",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "679992a404951bfc8d4687f9f547bea87ebf6332758b7911612b91643941fde4"
+    "sha256": "2462553d93728c1d9f1b429b3d42f23bd7f54c4f7976f9b8394b3a4b932c0217"
   }
 }
