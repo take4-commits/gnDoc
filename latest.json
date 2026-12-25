@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.8h",
-    "date": "2026-12-20",
-    "notes": "簡易ブラウザでダウンロードしている間、ステータスバーとアドレスバーに進み具合（％・量）を出し、終わったら緑の「✅ ダウンロード完了」と 📂（エクスプローラーで表示）を出すようにしました（exe 版）",
+    "version": "v0.4.8i",
+    "date": "2026-12-25",
+    "notes": "ビュワーの右クリックを整理しました。コピー・エクスプローラーで表示・コメントはいつも同じ位置に、読み上げ・表示・印刷・ファイルはサブメニューにまとめています",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.8h/gnDoc.exe",
-      "size": 4759040,
-      "sha256": "4767c0c83269513cd0111091777456c2622b3019cc2c8cbc528eb125a36b586b"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.8i/gnDoc.exe",
+      "size": 4761088,
+      "sha256": "d7d05c117ad2950c3ca75dd2385885cc9c8f74125b182b05601a9a638362116a"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.8h",
+    "version": "v0.4.8i",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "2462553d93728c1d9f1b429b3d42f23bd7f54c4f7976f9b8394b3a4b932c0217"
+    "sha256": "e331921645e4c3c284fe0f2419895f825027558ebf3d2c28a6a030015647ee4c"
   }
 }
