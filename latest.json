@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.8i",
-    "date": "2026-12-25",
-    "notes": "ビュワーの右クリックを整理しました。コピー・エクスプローラーで表示・コメントはいつも同じ位置に、読み上げ・表示・印刷・ファイルはサブメニューにまとめています",
+    "version": "v0.4.8v",
+    "date": "2026-12-26",
+    "notes": "📤 設定のエクスポートに、別ウィンドウの文書の内容や、開いているファイルの場所などが混ざることがあったのを直しました。使用許諾に同意した記録も入れなくなりました",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.8i/gnDoc.exe",
-      "size": 4761088,
-      "sha256": "d7d05c117ad2950c3ca75dd2385885cc9c8f74125b182b05601a9a638362116a"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.8v/gnDoc.exe",
+      "size": 4764160,
+      "sha256": "08be78f034ad4b0d0840b139ab1096d6c90735c7e71a2571339d00e547057631"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.8i",
+    "version": "v0.4.8v",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "e331921645e4c3c284fe0f2419895f825027558ebf3d2c28a6a030015647ee4c"
+    "sha256": "77ca461ef004ef655281a010a7df39192e209a265b9a5fdefbb18a345a99dd00"
   }
 }
