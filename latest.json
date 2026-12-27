@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.8v",
-    "date": "2026-12-26",
-    "notes": "📤 設定のエクスポートに、別ウィンドウの文書の内容や、開いているファイルの場所などが混ざることがあったのを直しました。使用許諾に同意した記録も入れなくなりました",
+    "version": "v0.4.9i",
+    "date": "2026-12-27",
+    "notes": "AI アプリ（Claude Code・ChatGPT の Codex・VS Code・Claude Desktop）と MCP で連携できるようになりました（exe だけ。既定はオフ）。AI の直しは1件ずつ確かめて取り込めます",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.8v/gnDoc.exe",
-      "size": 4764160,
-      "sha256": "08be78f034ad4b0d0840b139ab1096d6c90735c7e71a2571339d00e547057631"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.9i/gnDoc.exe",
+      "size": 5044224,
+      "sha256": "aadb257207a2673480f2eb420db9d70ee6ddaed95f404d76ca7f1558623824bd"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.8v",
+    "version": "v0.4.9i",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "77ca461ef004ef655281a010a7df39192e209a265b9a5fdefbb18a345a99dd00"
+    "sha256": "fb2b12442409c28b5ce42d3fd403cf997e84393fa26b9ae1c8a619ae50259198"
   }
 }
