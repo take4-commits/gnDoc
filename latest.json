@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.9i",
-    "date": "2026-12-27",
-    "notes": "AI アプリ（Claude Code・ChatGPT の Codex・VS Code・Claude Desktop）と MCP で連携できるようになりました（exe だけ。既定はオフ）。AI の直しは1件ずつ確かめて取り込めます",
+    "version": "v0.4.9r",
+    "date": "2026-12-28",
+    "notes": "exe 版で、保存のときに上書きする前の内容を Git にコミットし（最初はオフ）、過去のコミットと今の内容を「⇄ 差分を見る」で比べられるようにしました。画面と説明書の言葉も、分かりやすく直しました",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.9i/gnDoc.exe",
-      "size": 5044224,
-      "sha256": "aadb257207a2673480f2eb420db9d70ee6ddaed95f404d76ca7f1558623824bd"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.9r/gnDoc.exe",
+      "size": 5123584,
+      "sha256": "c24501c95bcdf7a383ed2fd4c1560ac76e66fe029736b6d689d83a6775bbfc74"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.9i",
+    "version": "v0.4.9r",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "fb2b12442409c28b5ce42d3fd403cf997e84393fa26b9ae1c8a619ae50259198"
+    "sha256": "09f54c5e56fe7c437f78ad936d58c26be03a0ec21777df3f7186004bb45ca900"
   }
 }
