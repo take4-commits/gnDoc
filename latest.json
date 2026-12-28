@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.9s",
+    "version": "v0.4.9t",
     "date": "2026-12-28",
-    "notes": "本文・表・図・コードの文字サイズを、`{size=85%}` のように 10%〜200% の間で 1% 刻みに変えられるようにしました（`{size=標準}` で戻す）",
+    "notes": "AI アプリとつながっている間、「🤖 AI 連携中」の周りに、光の輪が 1.5秒ごとに広がるようにしました",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.9s/gnDoc.exe",
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.9t/gnDoc.exe",
       "size": 5137408,
-      "sha256": "c9c2a3a0c1851141d47a249ded1c349eee996d4a8771f0a9fe925813abdb4daf"
+      "sha256": "9c64952ccff629f725d7fe5ffe63681af9154239cba11803914e970ca455f8a1"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.9s",
+    "version": "v0.4.9t",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "7cfdf4924f2f27725cf6c0f9d236362940931e4650a26ce7dbd9886aea30a31c"
+    "sha256": "e1fbf8184631795b53a01d352a1e92b6c8723ac48d44d7500db8a9027e861dcd"
   }
 }
