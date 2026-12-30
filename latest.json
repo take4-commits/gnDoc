@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.9t",
-    "date": "2026-12-28",
-    "notes": "AI アプリとつながっている間、「🤖 AI 連携中」の周りに、光の輪が 1.5秒ごとに広がるようにしました",
+    "version": "v0.4.9u",
+    "date": "2026-12-30",
+    "notes": "Web を AI と一緒に調べて Markdown に書くためのブラウザにしました。安全の修正もあります: 開いたサイトから手元のファイルを読めた件と、ページの「削除しますか？」が聞かずに進んだ件を直しました",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.9t/gnDoc.exe",
-      "size": 5137408,
-      "sha256": "9c64952ccff629f725d7fe5ffe63681af9154239cba11803914e970ca455f8a1"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.9u/gnDoc.exe",
+      "size": 5634048,
+      "sha256": "1a600534d9f5adf5e0467c6123c5a71885608cdcb5f63cdb0c448b9b03ab3198"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.9t",
+    "version": "v0.4.9u",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "e1fbf8184631795b53a01d352a1e92b6c8723ac48d44d7500db8a9027e861dcd"
+    "sha256": "b6d11d53eb52888655fbdfa88d61077b517fc2341d788a7bfbf78aca3e2d1a33"
   }
 }
