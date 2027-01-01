@@ -1,17 +1,17 @@
 {
   "gnDoc": {
-    "version": "v0.4.9w",
-    "date": "2026-12-31",
-    "notes": "画面の上端に 24px のバーを置き、操作のボタンをここにまとめました。左から ☰ gnDoc メニュー・📂 開く・🔄 再読み込み ｜ ⊠ 閉じる・ファイル名のプルダウン ｜ 🌓 テーマ・⚙️ 設定・❓ ヘルプ ｜ ─ □ ✕ です。最大化しても置き場所は変わりません",
+    "version": "v0.4.9z",
+    "date": "2027-01-01",
+    "notes": "アプリのアイコンを、肉球らしい形に描き直しました。指を離して並べ、掌に「.md」を入れています。.md のファイルの書類アイコンも、同じ肉球の指とオレンジの帯の「.md」にしました。起動のスプラッシュと gnDoc メニューのアイコンも同じ絵です",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.9w/gnDoc.exe",
-      "size": 7620608,
-      "sha256": "95090c9cec70a950b7104afad5fa7a003c81dc35a46d1053eeed58edcd924575"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.9z/gnDoc.exe",
+      "size": 7613952,
+      "sha256": "507f0cc1c703b75eb21676e4565d90d034b7517857196c342db82524ef8ca364"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.9w",
+    "version": "v0.4.9z",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "054bfbd97068d88c0c92e84ed78d4ee657ef4e0acec9948deebfbc11f8c2fd3f"
+    "sha256": "46c5413d2330eaa7ceffd517298809d0373470d2d231c38c16727df2e9a1bfab"
   }
 }
