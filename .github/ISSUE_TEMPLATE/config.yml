@@ -1,25 +1,37 @@
 blank_issues_enabled: true
 contact_links:
-  - name: ⚠️ サポートについて（必ずお読みください）
+  - name: ⚠️ サポートについて（必ずお読みください） / About support (please read)
     url: https://github.com/take4-commits/gnDoc/blob/main/README.md
     about: >-
       本アプリは個人が趣味で作成・公開しているものです。サポート、ご要望への対応、
       不具合修正のいずれも保証しておらず、Issue への返信も原則として行っておりません。
-      不具合の記録としての起票は歓迎しますが、対応をお約束できない点をご了承ください。
-  - name: 📄 初回セットアップ（ライブラリの生成）
+      不具合の記録としての起票は歓迎しますが、対応をお約束できない点をご了承ください。 /
+      This is a hobby project by one person. There is no support, no handling of requests,
+      and no guarantee of bug fixes, and Issues are generally not answered.
+      You are welcome to file a bug as a record, but no fix can be promised.
+  - name: 📄 初回セットアップ（ライブラリの生成） / First-time setup (generating the libraries)
     url: https://github.com/take4-commits/gnDoc/blob/main/README.md#2-入手と始め方
     about: >-
       文書や図・数式が表示されない場合、多くは gnDocRd-libs.js・gnDoc-app-libs.js が未生成です。
-      gnDoc.exe の画面上部の案内「🦉 LibGen.html を開く」から生成してください（初回の一度だけ）。
-  - name: 📧 商用・組織利用のライセンス申請
+      gnDoc.exe の画面上部の案内「🦉 LibGen.html を開く」から生成してください（初回の一度だけ）。 /
+      If documents, diagrams, or math are not shown, gnDocRd-libs.js and gnDoc-app-libs.js
+      have usually not been generated yet. Generate them from "🦉 Open LibGen.html" in the notice
+      at the top of the gnDoc.exe screen (only once, the first time).
+  - name: 📧 商用・組織利用のライセンス申請 / License requests for commercial or organizational use
     url: https://github.com/take4-commits/gnDoc/blob/main/LICENSE.md
     about: >-
       組織での標準採用・営利利用には事前の許諾が必要です。LICENSE.md 第9条の
-      窓口（メール）へご連絡ください。Issue ではお受けしていません。
-  - name: 🔗 再配布について（紹介はリンクでお願いします）
+      窓口（メール）へご連絡ください。Issue ではお受けしていません。 /
+      Adopting gnDoc as a standard tool in an organization or using it for profit needs prior
+      permission. Contact the address (email) in Article 9 of LICENSE.md. Requests are not accepted in Issues.
+  - name: 🔗 再配布について（紹介はリンクでお願いします） / Redistribution (please introduce gnDoc with a link)
     url: https://github.com/take4-commits/gnDoc/blob/main/LICENSE.md
     about: >-
       取得は誰でも自由ですが、配布元は本リポジトリ1本に保っています。
       配布サイト・まとめサイト・公開ストレージ・ミラーリポジトリ等へのアップロードは
       禁止です（古い版や古い規約が流通し、修正を届けられなくなるため）。
-      ご紹介いただく際は、ファイルを置かずに本リポジトリへリンクしてください。
+      ご紹介いただく際は、ファイルを置かずに本リポジトリへリンクしてください。 /
+      Anyone may download it, but this repository is kept as the only source of distribution.
+      Uploading it to download sites, public storage, mirror repositories, and so on is prohibited
+      (old versions and old terms would spread, and fixes could not reach users).
+      To introduce gnDoc, please link to this repository instead of placing the files.

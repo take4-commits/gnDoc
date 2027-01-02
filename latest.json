@@ -1,17 +1,18 @@
 {
   "gnDoc": {
-    "version": "v0.4.9z",
-    "date": "2027-01-01",
-    "notes": "アプリのアイコンを、肉球らしい形に描き直しました。指を離して並べ、掌に「.md」を入れています。.md のファイルの書類アイコンも、同じ肉球の指とオレンジの帯の「.md」にしました。起動のスプラッシュと gnDoc メニューのアイコンも同じ絵です",
+    "version": "v0.5.0i",
+    "date": "2027-01-02",
+    "notes": "画面の英語表示に対応しました。Windows の表示言語が日本語でないときは、メニュー・設定・ヘルプが英語になり、記法の語も英語で書けます。☰ の「ファイル」に、最近の文書10件を並べる「🕘 履歴」も足しました",
+    "notes_en": "English UI and English notation keywords (dir=tb, Done, bold…). New File > 🕘 History menu lists your 10 recent documents.",
     "exe": {
-      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.4.9z/gnDoc.exe",
-      "size": 7613952,
-      "sha256": "507f0cc1c703b75eb21676e4565d90d034b7517857196c342db82524ef8ca364"
+      "url": "https://github.com/take4-commits/gnDoc/releases/download/v0.5.0i/gnDoc.exe",
+      "size": 7789568,
+      "sha256": "8ecbc26c193f1b474ed4c73a8b2aacfd5dc97f1953fa3c561297fd351e47368c"
     }
   },
   "gnDocRd": {
-    "version": "v0.4.9z",
+    "version": "v0.5.0i",
     "url": "https://raw.githubusercontent.com/take4-commits/gnDoc/main/gnDocRd/gnDocRd.js",
-    "sha256": "46c5413d2330eaa7ceffd517298809d0373470d2d231c38c16727df2e9a1bfab"
+    "sha256": "9f4e920d97c196147526cc34fab9c907559ec864a13d36585dae55d5198289c3"
   }
 }

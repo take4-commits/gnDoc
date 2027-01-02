@@ -1,5 +1,7 @@
 # セキュリティ上の脆弱性の報告
 
+[日本語](#セキュリティ上の脆弱性の報告) | [English](#reporting-a-security-vulnerability)
+
 gnDoc（`gnDoc.exe`）と gnDocRd（`gnDocRd.js` ほか）のセキュリティ上の脆弱性を見つけたときの報告の仕方です。
 
 > [!IMPORTANT]
@@ -30,3 +32,34 @@ gnDoc（`gnDoc.exe`）と gnDocRd（`gnDocRd.js` ほか）のセキュリティ�
 ## 通信について
 
 gnDoc が外部と通信する機能と、その止め方は、[通信の方針](docs/gnDocNetworkPolicy.md) にあります。
+
+---
+
+## Reporting a security vulnerability
+
+How to report a security vulnerability in gnDoc (`gnDoc.exe`) and gnDocRd (`gnDocRd.js` and related files). The Japanese text above is the official version.
+
+> [!IMPORTANT]
+> **Do not write vulnerabilities in public Issues.** Others could learn about them before they are fixed.
+
+**Where to send it** (either one):
+
+1. **GitHub private reporting**: the "Security" tab of this repository → "Report a vulnerability" (only the author and the reporter can read it)
+2. **Email**: contact.take4@gmail.com (subject: "[Vulnerability report]")
+
+**What to include**:
+
+* The target (gnDoc.exe or gnDocRd) and the version ("対象バージョン" in the README, or the file information of the exe)
+* What happens and how to reproduce it (a minimal document or steps, if possible)
+* The possible impact (information leak, sending data outside, running arbitrary code, and so on)
+
+**How reports are handled**:
+
+> [!NOTE]
+> gnDoc is developed as a hobby alongside the author's main job. The author **makes efforts to handle** reported bugs and vulnerabilities **where possible**, but this is **not an obligation**. Whether, when, and how they are handled is up to the author ([LICENSE.md](LICENSE.md) Article 8 (3) and Article 9; reference translation: [LICENSE.en.md](LICENSE.en.md)).
+
+* This software is provided "as is". There is no guarantee that it is free of bugs or vulnerabilities. To the maximum extent permitted by law, the author is not liable for any damage caused by them (information leaks, unauthorized access, data corruption, and so on) ([LICENSE.md](LICENSE.md) Article 8 (1) (2))
+* Fixes are described in the Release notes
+* Only the latest version is supported. Old versions are not fixed
+
+**Network access**: the features of gnDoc that connect to outside servers, and how to turn them off, are described in the [network policy](docs/gnDocNetworkPolicy.md) (in Japanese).
